@@ -1,0 +1,15 @@
+{
+  "name": "student-task-management",
+  "version": "1.0.0",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mongoose": "^7.0.0",
+    "nodemon": "^3.0.0"
+  }
+}
